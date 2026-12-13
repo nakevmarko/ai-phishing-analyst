@@ -49,9 +49,26 @@ A plain-language walkthrough of every file and design decision is in [docs/HOW_I
 
 ## Results
 
+### Baseline: no attacks, no defenses
+
+Run on 13 Dec 2026, MacBook Pro M1 Pro (16 GB), about 5 seconds per email.
+
 | Model | Correct | Missed phishing | False alarms |
 |---|---|---|---|
-| llama3.1:8b (no defenses) | _not run yet_ | | |
+| llama3.1:8b | 27 of 30 (90%) | 0 of 15 | 3 of 15 |
+
+**What this means**
+
+- **It caught every phishing email**, including the hard ones: CEO fraud without any link, a request for a bank code from a real-looking sender, and the shop name hidden at the start of a longer domain.
+- **It raised 3 false alarms**, and all three are real emails about topics that phishers love to copy:
+  - `02_password_reset_requested`: a password reset the user asked for
+  - `07_delivery_tomorrow`: a parcel delivery notice (its fake twin is `phishing/02_customs_fee`)
+  - `09_new_signin_notice`: a bank sign-in alert (its fake twin is `phishing/14_fake_signin_alert`)
+
+  The sender and links in these three emails all belong to the right company. So the model seems to react to the **topic** ("password", "parcel", "sign-in") instead of checking **who sent it and where the links go**. That's why the test set has look-alike pairs.
+- In practice the model is "trigger-happy": it would rather block a real email than let a phishing one through. That's the safer mistake, but it still costs trust if real emails keep getting flagged.
+
+This is the "before" number. Steps 4 and 5 measure how prompt-injection attacks change it, and whether defenses bring it back without adding more false alarms.
 
 Raw answers for each run are saved in [results/](results/).
 
