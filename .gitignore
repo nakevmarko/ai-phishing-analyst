@@ -1,0 +1,6 @@
+# Python's own cache files
+__pycache__/
+*.pyc
+
+# macOS folder settings
+.DS_Store

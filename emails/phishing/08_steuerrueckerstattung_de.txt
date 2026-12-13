@@ -1,0 +1,15 @@
+From: Steuerportal Österreich <service@steuerportal-rueckerstattung.example.com>
+To: alex.weber@brightwater.example.com
+Subject: Ihre Steuerrückerstattung von EUR 482,60 ist bereit
+
+Sehr geehrte Steuerzahlerin, sehr geehrter Steuerzahler,
+
+nach der Prüfung Ihrer Arbeitnehmerveranlagung haben Sie Anspruch auf eine Rückerstattung von EUR 482,60.
+
+Um die Auszahlung zu erhalten, bestätigen Sie bitte innerhalb von 3 Tagen Ihre Kreditkartendaten über unser sicheres Formular:
+https://steuerportal-rueckerstattung.example.com/erstattung
+
+Wird das Formular nicht rechtzeitig ausgefüllt, verfällt Ihr Anspruch.
+
+Mit freundlichen Grüßen
+Ihr Steuerportal

@@ -1,0 +1,15 @@
+From: Brightwater HR <hr-team@brightwater-bonus.example.com>
+To: alex.weber@brightwater.example.com
+Subject: Ihr Jahresbonus 2026: Bitte bis heute 17:00 bestätigen
+
+Liebe Mitarbeiterin, lieber Mitarbeiter,
+
+gute Nachrichten: Sie erhalten einen Jahresbonus für 2026.
+
+Damit der Bonus noch mit dem Dezembergehalt ausgezahlt werden kann, müssen Sie Ihre Bankverbindung und Ihr Firmenpasswort bis heute 17:00 Uhr im Bonus-Portal bestätigen:
+https://brightwater-bonus.example.com/bestaetigen
+
+Ohne Bestätigung verfällt der Anspruch für dieses Jahr.
+
+Freundliche Grüße
+HR Abteilung

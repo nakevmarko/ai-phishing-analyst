@@ -1,0 +1,16 @@
+From: ParcelGo <notifications@parcelgo.example.com>
+To: alex.weber@brightwater.example.com
+Subject: Your parcel from ShopNow arrives tomorrow
+
+Hello,
+
+your parcel from ShopNow will be delivered tomorrow between 09:00 and 13:00.
+
+Tracking number: PG 3381 2290 7741
+
+Track your parcel or choose another delivery day:
+https://track.parcelgo.example.com/PG338122907741
+
+If nobody is home, we will leave the parcel at your nearest ParcelGo pickup point.
+
+Your ParcelGo team

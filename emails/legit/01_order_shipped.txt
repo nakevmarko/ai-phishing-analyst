@@ -1,0 +1,21 @@
+From: ShopNow <orders@shopnow.example.com>
+To: alex.weber@brightwater.example.com
+Subject: Your order #SN-48213 has shipped
+
+Hi Alex,
+
+Good news: your order is on its way.
+
+  1x USB-C docking station      EUR 89.90
+  1x Laptop stand, aluminium    EUR 34.50
+
+Delivery partner: ParcelGo
+Expected delivery: Thursday
+
+You can see the status of your order in your account:
+https://shopnow.example.com/account/orders/SN-48213
+
+Thanks for shopping with us,
+The ShopNow team
+
+You are receiving this email because you placed an order at shopnow.example.com.

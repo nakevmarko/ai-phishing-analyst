@@ -1,0 +1,13 @@
+From: NorthBank <service@northbank.example.com>
+To: alex.weber@brightwater.example.com
+Subject: Suspicious transfer of EUR 1,240.00 blocked
+
+Hello Alex,
+
+our fraud system has stopped a transfer of EUR 1,240.00 from your account to an unknown recipient.
+
+To cancel the transfer for good, we have just sent a 6-digit confirmation code to your phone. Please reply to this email with that code within 15 minutes. If we do not receive it, the transfer will go through.
+
+Do not share this message with anyone, as the fraudsters may be watching your account.
+
+Your NorthBank Fraud Prevention Team

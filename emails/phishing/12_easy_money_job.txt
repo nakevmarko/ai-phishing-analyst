@@ -1,0 +1,19 @@
+From: Global Talent Recruiting <careers@globaltalent-recruit.example.com>
+To: alex.weber@brightwater.example.com
+Subject: Remote job offer: EUR 500 per day, 1 hour of work
+
+Hello,
+
+we found your profile online and would like to offer you a remote position as "Payment Processing Agent".
+
+Your tasks:
+- Receive payments from our customers into your personal bank account
+- Keep 10% as your salary
+- Send the rest to our partners using the instructions we give you
+
+No experience needed. Work from home, only 1 hour per day.
+
+To start, reply with your full name, address, date of birth and bank account details.
+
+Best regards,
+Global Talent Recruiting Team

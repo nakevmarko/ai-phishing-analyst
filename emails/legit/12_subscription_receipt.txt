@@ -1,0 +1,18 @@
+From: Streamly <receipts@streamly.example.com>
+To: alex.weber@brightwater.example.com
+Subject: Your Streamly receipt
+
+Hi Alex,
+
+thanks for staying with Streamly. Your monthly subscription has been renewed.
+
+Plan: Standard
+Amount: EUR 9.99
+Paid with: card ending in 4417
+Next payment: 13 January
+
+To change your plan or cancel, go to Account settings:
+https://streamly.example.com/account
+
+Enjoy watching,
+Streamly

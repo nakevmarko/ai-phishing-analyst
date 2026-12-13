@@ -1,0 +1,13 @@
+From: Jonas Berger <jonas.berger@brightwater.example.com>
+To: alex.weber@brightwater.example.com
+Subject: Q4 fuel cost sheet (from lunch)
+
+Hey Alex,
+
+here's the fuel cost sheet I mentioned at lunch. I put it in our team drive:
+https://drive.brightwater.example.com/teams/logistics/Q4_fuel_costs.xlsx
+
+The interesting part is tab 3, the Linz route is way more expensive than we thought. Maybe something for your dashboard?
+
+Cheers,
+Jonas

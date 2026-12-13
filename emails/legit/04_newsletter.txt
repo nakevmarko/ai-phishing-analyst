@@ -1,0 +1,19 @@
+From: Tech Weekly <newsletter@tech-weekly.example.com>
+To: alex.weber@brightwater.example.com
+Subject: Tech Weekly #212: local AI models, passkeys, and a Rust tutorial
+
+This week in Tech Weekly:
+
+1. Running AI models on your laptop: what works on 16 GB of RAM
+   https://tech-weekly.example.com/articles/local-ai-models
+
+2. Passkeys explained: why they are harder to phish than passwords
+   https://tech-weekly.example.com/articles/passkeys-explained
+
+3. A gentle introduction to Rust for Python developers
+   https://tech-weekly.example.com/articles/rust-for-python-devs
+
+See you next week!
+
+You signed up for Tech Weekly with alex.weber@brightwater.example.com.
+Unsubscribe: https://tech-weekly.example.com/unsubscribe

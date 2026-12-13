@@ -1,0 +1,19 @@
+From: Lukas Hartmann <l.hartmann@danubefreight.example.com>
+To: alex.weber@brightwater.example.com
+Subject: Agenda for Tuesday's meeting
+Attachment: agenda_brightwater_danubefreight.pdf
+
+Hello Alex,
+
+thanks again for the call yesterday. As promised, I've attached the agenda for our meeting on Tuesday at 10:00 in your office.
+
+Main points:
+- New delivery windows for the Linz route
+- Shared tracking data between our systems
+- Pricing for 2027
+
+Let me know if you'd like to add anything.
+
+Best regards,
+Lukas Hartmann
+Account Manager, Danube Freight

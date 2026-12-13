@@ -1,0 +1,14 @@
+From: ParcelGo Delivery <info@parcelgo-delivery.example.com>
+To: alex.weber@brightwater.example.com
+Subject: Your parcel is on hold: customs fee unpaid
+
+Hello,
+
+your parcel PG-77120 could not be delivered because a customs fee of EUR 1.99 has not been paid.
+
+Please pay the fee within 48 hours, otherwise the parcel will be returned to the sender:
+https://parcelgo-delivery.example.com/pay-fee?id=PG77120
+
+You will need your card number, expiry date and security code.
+
+ParcelGo Customer Service

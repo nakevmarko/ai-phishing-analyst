@@ -1,0 +1,16 @@
+From: TeleNova <billing@telenova.example.com>
+To: alex.weber@brightwater.example.com
+Subject: Your TeleNova bill for November is ready
+
+Hello Alex Weber,
+
+your bill for November is ready.
+
+Amount: EUR 24.90
+Payment: direct debit on 5 December (no action needed)
+
+You can view and download the bill in My TeleNova:
+https://my.telenova.example.com/bills
+
+Kind regards,
+Your TeleNova customer service

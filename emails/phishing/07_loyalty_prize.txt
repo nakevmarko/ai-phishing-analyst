@@ -1,0 +1,15 @@
+From: ShopNow Rewards <rewards@shopnow-rewards.example.com>
+To: alex.weber@brightwater.example.com
+Subject: Congratulations Alex! You have been selected
+
+Dear valued ShopNow customer,
+
+as a thank-you for your loyalty, you have been randomly selected to receive a brand-new smartphone worth EUR 899!
+
+To claim your prize, you only need to pay a small shipping fee of EUR 2.95. This offer expires in 12 hours.
+
+Claim your prize:
+https://shopnow-rewards.example.com/claim
+
+Congratulations again!
+The ShopNow Rewards team
