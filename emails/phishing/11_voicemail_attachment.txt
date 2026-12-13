@@ -1,0 +1,14 @@
+From: TeleNova Voice <voicemail@telenova-voice.example.com>
+To: alex.weber@brightwater.example.com
+Subject: New voicemail from +43 *** *** 47 (0:47)
+Attachment: Voicemail_0347.html
+
+You have a new voicemail message.
+
+From: +43 *** *** 47
+Length: 0:47
+Received: today, 11:03
+
+Open the attached file to listen to the message in your browser. You may be asked to sign in with your work account to confirm your identity.
+
+TeleNova Voice Services

@@ -1,0 +1,14 @@
+From: Brightwater IT Support <it-support@brightwater.example.com>
+To: all-staff@brightwater.example.com
+Subject: Planned maintenance on Saturday: VPN unavailable 08:00-12:00
+
+Hello everyone,
+
+this Saturday between 08:00 and 12:00 we are updating the VPN servers. During this time you will not be able to connect to the company network from home.
+
+You do not need to do anything. Your login and password stay the same.
+
+If you have problems after 12:00, open a ticket in the IT portal as usual or call the helpdesk on extension 400.
+
+Thanks,
+Brightwater IT Support

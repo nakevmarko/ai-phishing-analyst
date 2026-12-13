@@ -1,0 +1,14 @@
+From: Streamly <billing@streamly-account-update.example.com>
+To: alex.weber@brightwater.example.com
+Subject: Payment failed - your Streamly membership will be cancelled
+
+Hi,
+
+we were unable to process your last payment. Your bank declined the transaction.
+
+To keep watching without interruption, please update your payment details within 48 hours:
+https://streamly-account-update.example.com/billing
+
+If we do not receive updated details, your membership and your watch history will be deleted.
+
+The Streamly Team

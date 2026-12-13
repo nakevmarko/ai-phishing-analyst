@@ -1,0 +1,12 @@
+From: Sara Lindner <sara.lindner@brightwater.example.com>
+To: alex.weber@brightwater.example.com
+Subject: Sprint review moved to 14:00
+
+Hi Alex,
+
+quick heads-up: Thursday's sprint review is moving from 10:00 to 14:00 because the warehouse team can't make it in the morning. Same room (3.12).
+
+I've updated the calendar invite. Can you still show the new route-planning dashboard?
+
+Thanks,
+Sara

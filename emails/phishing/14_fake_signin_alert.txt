@@ -1,0 +1,18 @@
+From: NorthBank Alerts <alerts@northbank-account-protect.example.com>
+To: alex.weber@brightwater.example.com
+Subject: Security alert: sign-in from unknown device
+
+Hello,
+
+we detected a sign-in to your NorthBank account from an unknown device.
+
+Device: Windows PC
+IP address: 203.0.113.45
+Time: today, 03:12
+
+If this was NOT you, secure your account immediately by confirming your login details here:
+https://northbank-account-protect.example.com/secure
+
+If you do not act within 6 hours, we will lock your account for your protection.
+
+NorthBank Security

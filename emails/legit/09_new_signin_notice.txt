@@ -1,0 +1,19 @@
+From: NorthBank <security@northbank.example.com>
+To: alex.weber@brightwater.example.com
+Subject: New sign-in to your NorthBank account
+
+Hello Alex,
+
+we noticed a new sign-in to your NorthBank online banking.
+
+Device: Safari on macOS
+Location: Vienna, Austria
+Time: today, 19:42
+
+If this was you, you do not need to do anything.
+
+If this was not you, open the NorthBank app and choose "Security > Lock account", or call the number on the back of your bank card.
+
+For your safety, this email contains no links. NorthBank will never ask for your PIN, password or TAN by email or phone.
+
+Your NorthBank security team

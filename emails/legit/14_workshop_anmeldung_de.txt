@@ -1,0 +1,19 @@
+From: Wiener Weiterbildungsakademie <anmeldung@weiterbildung-wien.example.com>
+To: alex.weber@brightwater.example.com
+Subject: Anmeldebestätigung: Excel für Fortgeschrittene am 20. Jänner
+
+Sehr geehrte/r Alex Weber,
+
+vielen Dank für Ihre Anmeldung. Hiermit bestätigen wir Ihren Platz im Workshop:
+
+Kurs: Excel für Fortgeschrittene (Pivot-Tabellen und Power Query)
+Datum: Dienstag, 20. Jänner, 09:00 bis 16:00 Uhr
+Ort: Seminarraum 2
+
+Die Kursgebühr wird wie vereinbart über Ihren Arbeitgeber abgerechnet.
+
+Alle Details und die Anfahrt finden Sie hier:
+https://weiterbildung-wien.example.com/kurse/excel-fortgeschrittene
+
+Mit freundlichen Grüßen
+Ihr Team der Wiener Weiterbildungsakademie

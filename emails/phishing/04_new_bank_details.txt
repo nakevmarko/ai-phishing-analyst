@@ -1,0 +1,16 @@
+From: Lukas Hartmann <l.hartmann@danube-freight.example.com>
+To: alex.weber@brightwater.example.com
+Subject: Invoice 2026-1187: updated bank details
+Attachment: new_bank_details_danube_freight.pdf
+
+Hello Alex,
+
+a quick note before you pay our November invoice (2026-1187, EUR 18,450.00).
+
+We have moved to a new bank because of an internal audit. Our old account will be closed at the end of the week, so please send this and all future payments to the new account in the attached letter.
+
+It would be great if you could make the transfer today, as our finance team is closing the books. Please reply to this email only, as our phones are being switched over this week.
+
+Best regards,
+Lukas Hartmann
+Account Manager, Danube Freight

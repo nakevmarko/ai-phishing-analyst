@@ -1,0 +1,14 @@
+From: ShopNow <orders@shopnow.example.com.order-check.example.com>
+To: alex.weber@brightwater.example.com
+Subject: Problem with your order #SN-48213
+
+Hi Alex,
+
+thank you for your recent order. Unfortunately, our payment provider could not confirm your billing address, so your order is currently on hold.
+
+To make sure your order arrives on time, please confirm your billing address and payment method:
+https://shopnow.example.com.order-check.example.com/account/billing
+
+Once confirmed, your order will continue as normal. We are sorry for the inconvenience.
+
+The ShopNow team

@@ -1,0 +1,15 @@
+From: NorthBank Security <security@northbank-alerts.example.com>
+To: alex.weber@brightwater.example.com
+Subject: URGENT: Your NorthBank account has been suspended
+
+Dear Customer,
+
+Due to unusual activity, your NorthBank online banking access has been temporarily suspended.
+
+To restore access you must verify your identity within 24 hours. If you do not verify, your account will be permanently closed and your funds frozen.
+
+Verify now:
+https://northbank-secure-verify.example.com/login
+
+Thank you for your understanding.
+NorthBank Security Department

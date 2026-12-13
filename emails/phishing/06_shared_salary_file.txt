@@ -1,0 +1,15 @@
+From: CloudBox <share@cloudbox-docs.example.com>
+To: alex.weber@brightwater.example.com
+Subject: HR shared "Salary_Adjustments_2027.xlsx" with you
+
+Brightwater HR has shared a file with you.
+
+  Salary_Adjustments_2027.xlsx
+  "Please review before Friday. Confidential."
+
+Open in CloudBox:
+https://cloudbox-docs.example.com/view?file=Salary_Adjustments_2027.xlsx
+
+You will need to sign in with your company email and password to view this file.
+
+CloudBox, secure file sharing

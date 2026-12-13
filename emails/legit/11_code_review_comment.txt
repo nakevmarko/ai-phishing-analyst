@@ -1,0 +1,13 @@
+From: CodeHub <notifications@codehub.example.com>
+To: alex.weber@brightwater.example.com
+Subject: [brightwater/route-planner] New comment on pull request #57
+
+Sara Lindner commented on your pull request #57 "Add delivery time estimates":
+
+> Looks good! Could you add a test for routes that cross midnight? Otherwise ready to merge.
+
+View it on CodeHub:
+https://codehub.example.com/brightwater/route-planner/pull/57
+
+You are receiving this because you opened this pull request.
+Manage notifications: https://codehub.example.com/settings/notifications
